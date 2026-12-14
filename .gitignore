@@ -1,5 +1,37 @@
+# Node.js and Vite
 node_modules/
 dist/
+.vite/
+coverage/
+npm-debug.log*
+
+# Python bridge and tests
 .venv/
+venv/
 __pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+
+# ESP32 build outputs and local flash backups
+/build/
+firmware/**/build/
+*.elf
+*.bin
+*.hex
+*.map
+esp32-backup.*/
+
+# Local configuration and logs
+.env
+.env.*
+!.env.example
+*.log
+
+# macOS and editor files
 .DS_Store
+._*
+.idea/
+.vscode/
+*.swp
+*~
