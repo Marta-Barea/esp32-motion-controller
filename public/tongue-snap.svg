@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-58 -30 640 329">
+ <title>Tongue Snap!</title>
+ <defs>
+ <linearGradient id="ice" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".42" stop-color="#eaffff"/><stop offset=".88" stop-color="#63eeff"/><stop offset="1" stop-color="#42c7ff"/></linearGradient>
+ <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fffba2"/><stop offset=".48" stop-color="#ffdc40"/><stop offset="1" stop-color="#ff8621"/></linearGradient>
+ <g id="top"><path d="M0 3L79 0 78 28 54 28 51 98 21 100 23 30 1 32Z" transform="translate(0 14) rotate(-8 40 50)"/><path d="M45 0Q88 -1 86 48Q84 101 40 101Q-3 100 0 51Q2 1 45 0Z M45 26Q32 26 31 52Q30 76 41 75Q54 75 55 49Q57 25 45 26Z" transform="translate(82 4) rotate(-4 40 50)"/><path d="M1 3L28 1 53 46 53 0 82 0 78 98 52 100 28 53 28 99 0 99Z" transform="translate(174 0) rotate(0 40 50)"/><path d="M81 13L64 35Q32 10 30 55Q29 82 54 75L55 65 43 65 44 45 83 44 80 91Q63 102 37 100Q-4 98 0 50Q3 3 44 0Q68 -2 81 13Z" transform="translate(263 1) rotate(1 40 50)"/><path d="M1 2L33 0 30 61Q29 78 42 76Q53 76 54 59L56 1 85 1 82 63Q81 102 39 100Q-2 100 0 63Z" transform="translate(353 5) rotate(4 40 50)"/><path d="M2 3L72 0 70 26 32 26 32 39 61 39 60 59 31 60 31 74 68 73 66 98 0 100Z" transform="translate(444 14) rotate(7 40 50)"/></g><g id="low" transform="translate(22 110) scale(1.195 1.24)"><path d="M76 11L60 32Q39 19 32 29Q27 35 49 41Q80 49 75 73Q69 102 30 100Q10 99 -1 87L13 66Q30 81 42 74Q50 68 27 61Q-4 51 2 28Q10 -1 44 0Q62 0 76 11Z" transform="translate(0 6) rotate(-6 40 50)"/><path d="M1 3L28 1 53 46 53 0 82 0 78 98 52 100 28 53 28 99 0 99Z" transform="translate(82 2) rotate(-1 40 50)"/><path d="M0 99L29 3 69 0 92 97 60 99 58 82 32 83 28 100Z M39 61L54 61 49 29Z" transform="translate(168 0) rotate(2 40 50)"/><path d="M3 4Q81 -14 80 33Q80 73 31 70L30 99 0 100Z M32 26L31 48Q51 49 50 35Q50 23 32 26Z" transform="translate(264 2) rotate(5 40 50)"/><path d="M4 3L42 0 28 63 5 64Z M17 70Q33 69 32 85Q30 101 14 100Q-2 99 0 85Q1 71 17 70Z" transform="translate(350 8) rotate(7 40 50)"/></g>
+ </defs>
+ <g transform="rotate(-5 245 118) skewX(-5)" stroke-linejoin="round" fill-rule="evenodd">
+ <g transform="translate(0 0)">
+ <use href="#top" stroke="#141044" stroke-width="24" fill="#141044" y="16"/>
+ <use href="#top" stroke="#141044" stroke-width="24" fill="#141044"/>
+ <use href="#top" stroke="#5e3fc5" stroke-width="7" fill="#5e3fc5" y="10"/>
+ <use href="#top" stroke="#168dea" stroke-width="5" fill="#168dea" y="6"/>
+ <use href="#top" stroke="#ffffff" stroke-width="4" fill="url(#ice)"/>
+ </g><g transform="translate(10 0)">
+ <use href="#low" stroke="#141044" stroke-width="24" fill="#141044" y="16"/>
+ <use href="#low" stroke="#141044" stroke-width="24" fill="#141044"/>
+ <use href="#low" stroke="#dd336c" stroke-width="7" fill="#dd336c" y="10"/>
+ <use href="#low" stroke="#ff8148" stroke-width="5" fill="#ff8148" y="6"/>
+ <use href="#low" stroke="#fff39b" stroke-width="4" fill="url(#sun)"/>
+ </g>
+ <g transform="translate(66 14) scale(.81)"><path d="M0 -22Q2 -3 16 0Q2 3 0 22Q-2 3 -16 0Q-2 -3 0 -22" fill="#ffffdd"/></g><g transform="translate(489 117) scale(.94)"><path d="M0 -22Q2 -3 16 0Q2 3 0 22Q-2 3 -16 0Q-2 -3 0 -22" fill="#ffffdd"/></g>
+ <g transform="translate(-10 223) scale(.74)"><path d="M0 -22Q2 -3 16 0Q2 3 0 22Q-2 3 -16 0Q-2 -3 0 -22" fill="#ffffdd"/></g>
+ <path d="M-19 114L-44 97 -48 111 -18 121ZM-18 134L-40 135 -38 146Z M526 19L540 -7 552 4 532 23ZM540 34L568 24 569 37 539 41Z" fill="#ffe84a"/>
+ </g></svg>

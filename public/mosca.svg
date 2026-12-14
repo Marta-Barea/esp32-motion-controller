@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Tongue Snap! fly</title>
+  <defs>
+    <linearGradient id="wing" x2=".3" y2="1">
+      <stop stop-color="#fff"/><stop offset="1" stop-color="#6acfff"/>
+    </linearGradient>
+    <radialGradient id="eye" cx=".35" cy=".2" r=".92">
+      <stop stop-color="#ff7786"/><stop offset=".6" stop-color="#ff2e52"/><stop offset="1" stop-color="#930844"/>
+    </radialGradient>
+    <linearGradient id="body" x2=".2" y2="1">
+      <stop stop-color="#725596"/><stop offset=".52" stop-color="#34244e"/><stop offset="1" stop-color="#160f2d"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 44l-3 10-6 2m18-9 2 9-5 3m14-13 6 8-4 3" fill="none" stroke="#a99ee0" stroke-width="3"/>
+    <path d="M31 31C28 14 33 1 43 4s2 19-12 27Z" fill="url(#wing)" stroke="#d6faff" stroke-width="2"/>
+    <ellipse cx="38" cy="38" rx="22" ry="14" transform="rotate(10 38 38)" fill="url(#body)" stroke="#8c7bbb" stroke-width="1.6"/>
+    <path d="M30 30C35 15 56 4 61 14s-9 18-31 16Z" fill="url(#wing)" stroke="#edffff" stroke-width="2"/>
+    <path d="M48 17q5-4 9-2" stroke="white" fill="none" stroke-width="3"/>
+    <path d="M13 25Q12 16 6 15m16 10q0-12 4-14" stroke="#a59cdb" stroke-width="2.6" fill="none"/>
+    <ellipse cx="19" cy="35" rx="17" ry="16" fill="#201b37"/>
+    <g fill="url(#eye)" stroke="#ff9dae" stroke-width="1">
+      <ellipse cx="11" cy="33" rx="8.5" ry="11.5"/>
+      <ellipse cx="26" cy="33" rx="10" ry="13"/>
+    </g>
+    <g fill="#160d26"><ellipse cx="9.5" cy="33" rx="4.6" ry="7"/><ellipse cx="24" cy="33" rx="5.8" ry="8"/></g>
+    <g fill="#fff"><circle cx="8" cy="30" r="2.6"/><circle cx="22" cy="30" r="3.1"/></g>
+  </g>
+</svg>

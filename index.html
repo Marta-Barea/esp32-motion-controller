@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tongue Snap!</title>
+    <link rel="icon" href="/fly-32.png" sizes="32x32" />
+    <link rel="icon" type="image/svg+xml" href="/mosca.svg?v=2" />
+    <link rel="apple-touch-icon" href="/fly-180.png" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body data-phase="intro">
+    <canvas
+      id="stage"
+      aria-label="Aim at the fly with your mouse, touchscreen, or ESP32 controller. Click, release, or flick to catch it."
+    ></canvas>
+    <div id="aim" aria-hidden="true">
+      <svg viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+        <circle cx="28" cy="28" r="18" stroke-dasharray="18.27 10" transform="rotate(16 28 28)" />
+        <path d="M28 3v8m0 34v8M3 28h8m34 0h8" />
+        <circle cx="28" cy="28" r="2" fill="currentColor" />
+      </svg>
+    </div>
+    <svg style="display: none" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="mouse" viewBox="0 0 24 24">
+        <rect x="5" y="2" width="14" height="20" rx="7" />
+        <path d="M12 6v4" />
+      </symbol>
+      <symbol id="pad" viewBox="0 0 24 24">
+        <path d="M7 5h10q3 0 4 5l1 7q-1 5-6-1H8q-5 6-6 1l1-7q1-5 4-5Z M6 10h4M8 8v4M15 11h.2M18 9h.2" />
+      </symbol>
+    </svg>
+    <header>
+      <div class="glass score" aria-label="Level progress">
+        <img src="/mosca.svg?v=2" alt="Flies" />
+        <span><output id="count">0</output><small id="goal"></small></span>
+        <div class="level">
+          <strong id="level"></strong>
+          <div id="steps"></div>
+        </div>
+      </div>
+      <nav>
+        <button id="mode" class="glass" title="Use the ESP32 when connected" aria-label="Switch input method">
+          <svg><use href="#mouse" /></svg><span>Mouse</span>
+        </button>
+        <button id="sound" class="glass" title="Mute" aria-label="Mute">
+          <svg viewBox="0 0 24 24">
+            <path d="M3 9h4l5-4v14l-5-4H3Z" />
+            <path class="on" d="M16 8q4 4 0 8m3-11q7 7 0 14" />
+            <path class="off" d="m16 10 5 5m0-5-5 5" />
+          </svg>
+        </button>
+        <button id="full" class="glass" title="Enter fullscreen" aria-label="Enter fullscreen">
+          <svg viewBox="0 0 24 24">
+            <path class="on" d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5" />
+            <path class="off" d="M9 4v5H4m11-5v5h5M9 20v-5H4m11 5v-5h5" />
+          </svg>
+        </button>
+      </nav>
+    </header>
+    <section class="menu" id="intro">
+      <h1><img src="/tongue-snap.svg" alt="Tongue Snap!" /></h1>
+      <p id="mission"></p>
+      <button class="primary" id="start">
+        <svg viewBox="0 0 24 24"><path d="M5 4Q5 1 8 3L21 11Q23 12 21 14L8 22Q5 24 5 20Z" /></svg>
+        Play
+      </button>
+      <span id="shortcut"></span>
+    </section>
+    <section class="menu" id="victory" aria-live="polite">
+      <div id="stars" aria-hidden="true"></div>
+      <h2>Victory!</h2>
+      <p id="result"></p>
+      <p id="again">Play again?</p>
+      <button class="primary" id="replay">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="3">
+          <path d="M3 11a9 9 0 1 1 2 7M3 4v7h7" />
+        </svg>
+        Replay
+      </button>
+      <button class="back" id="home">Back to title</button>
+    </section>
+    <section id="between" aria-live="polite">
+      <span id="cleared"></span>
+      <h2 id="next"></h2>
+      <p id="objective"></p>
+    </section>
+    <footer class="glass" id="guide">
+      <svg><use href="#mouse" /></svg>Aim<i></i><kbd>Space</kbd>Shoot
+    </footer>
+    <section id="setup" class="glass" hidden>
+      <strong id="pose"></strong>
+      <button id="capture">Save position · Space</button>
+      <button id="defaults">Reset to defaults</button>
+      <button id="cancel">Cancel</button>
+    </section>
+    <div role="status" id="notice" class="glass"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
